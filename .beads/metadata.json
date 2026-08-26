@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "aerobeat_web_template_assembly",
+  "project_id": "846ef9e0-a8e2-4d5f-ba3f-7382439e2258"
+}
